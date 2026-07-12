@@ -1,0 +1,284 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+   
+}
+@model IEnumerable<PersonalInfoModel> ;
+
+
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+
+
+        <!-- Content Sections -->
+        <div class="contentArea" id="Introduction">
+            <!-- Introduction Section -->
+            <div 
+              class="section-header-small">
+                    <div class="small-logo">
+
+      <img style="
+                           
+height: 100%; width: 100%; margin-bottom: 20px;" src="images/logo.png" alt="Client 3">
+                     
+
+                    </div>
+
+                    <div class="small-brand">
+                        <h3>Tajoj-plt</h3>
+                        <p>Fly On your own
+                        </p>
+                    </div>
+                </div>
+             
+                <!-- Hero Banner -->
+                <div class="intro-hero">
+                    <div class="intro-hero-content">
+                      
+                            <img style="border-radius: 50%; 
+
+	border: 3px solid var(--glass-border);
+                             border-color: #00f0ff; max-height: 30%; max-width: 30%;  min-height: 30%; min-width: 30%; margin-bottom: 20px;" src="images/pro.png" alt="Client 3">
+                     
+                        <h1 class="intro-headline">Let's Build Digital<br><span>Experiences</span> That Matter</h1>
+                    
+                        <p class="intro-subtext">
+                          @foreach (var e in Model)
+{
+@e.Personal_info_resume
+
+}
+
+                            </p>
+                        <div class="intro-cta-group">
+                            <button class="intro-cta-primary"> Git Hub Account</button>
+                            <button class="intro-cta-secondary"> Contact Info</button>
+                        </div>
+                    </div>
+                    <div class="intro-hero-visual">
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">📱</span>
+                            <span class="card-text">mobile apps</span>
+                        </div>
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">🖥️</span>
+                            <span class="card-text">system Design</span>
+                        </div>
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">💻</span>
+                            <span class="card-text">Cloud Solutions</span>
+                        </div>
+                        <div class="intro-orb"></div>
+                    </div>
+                </div>
+
+                <div class="section-header">
+                    <h2 class="section-title">Services & Technologies</h2>
+                    <p class="section-subtitle"> Hands on Technologies Services</p>
+                </div>
+
+                <!-- Core Values -->
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">🖥️</div>
+                        <h3>system Design</h3>
+                        <p>We embrace emerging technologies and push creative boundaries to deliver solutions that set new industry standards.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">📱</div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Every pixel, every interaction is designed with real users in mind. We create experiences people genuinely love.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">💻</div>
+                        <h3>Softwere Development</h3>
+                        <p>Beautiful design meets measurable impact. We track, iterate, and optimize for outcomes that matter to your business.</p>
+                    </div>
+                </div>
+
+                <!-- Tech Stack Preview -->
+                <div class="intro-tech">
+                    <p class="tech-label">Technologies We Master</p>
+                    <div class="tech-marquee">
+                        <div class="tech-track">
+                            <span class="tech-item">React-Native</span>
+                            <span class="tech-item">Express Js</span>
+                            <span class="tech-item">Node.js</span>
+                            <span class="tech-item">C#</span>
+                            <span class="tech-item">.Net Core</span>
+                            <span class="tech-item">Asp.net MVC</span>
+                            <span class="tech-item">PHP</span>
+                            <span class="tech-item">HTML</span>
+                            <span class="tech-item">Css</span>
+                            <span class="tech-item">Java Script</span>
+                            <span class="tech-item">Type-Script</span>
+                            <span class="tech-item">Microsoft Azure</span>
+                            <span class="tech-item">MongoDB</span>
+                            <span class="tech-item">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header">
+                    <br><br><br>
+                    <h2 class="section-title">Portfolio & ShowCases</h2>
+                    <p class="section-subtitle">Explore my latest works</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="web">
+                        <img src="images/coding-screen.jpg" alt="Project 1">
+                        <div class="gallery-overlay">
+                            <h4>E-Commerce Platform</h4>
+                            <p>Web Development</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="mobile">
+                        <img src="images/ai-mobile-app.jpg" alt="Project 2">
+                        <div class="gallery-overlay">
+                            <h4>Fitness App</h4>
+                            <p>Mobile Development</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="branding">
+                        <img src="images/brand-identity.jpg" alt="Project 3">
+                        <div class="gallery-overlay">
+                            <h4>Brand Identity</h4>
+                            <p>Design & Branding</p>
+                        </div>
+                    </div>
+                 
+                  
+                </div>
+
+                @* <div class="section-header">
+                    <br><br><br>
+                    <h4 class="section-subtitle">Puplic GitHub Repos</h4>
+                    
+                </div>
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">🔒</div>
+                        <h3>system Design</h3>
+                        <p>We embrace emerging technologies and push creative boundaries to deliver solutions that set new industry standards.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Every pixel, every interaction is designed with real users in mind. We create experiences people genuinely love.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Softwere Development</h3>
+                        <p>Beautiful design meets measurable impact. We track, iterate, and optimize for outcomes that matter to your business.</p>
+                    </div>
+                </div> *@
+
+
+                <div class="section-header">
+                    <br><br><br>
+                    <h2 class="section-title">Cerficates & Achivments</h2>
+                    <p class="section-subtitle">Let's create something amazing together</p>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="development">
+                        <div class="services-list">
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/1.png" alt="AI Development">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>AI Development</h4>
+                                    <p>Custom AI solutions powered by machine learning and neural networks for intelligent automation and predictive analytics.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/2.png" alt="Web Applications">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Web Applications</h4>
+                                    <p>Responsive, scalable web apps built with modern frameworks like React, Vue, and Next.js for optimal performance.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                            <div class="service-row">
+                                <div class="service-row-icon">
+                                    <img src="images/ai-mobile-app.jpg" alt="Mobile Apps">
+                                </div>
+                                <div class="service-row-content">
+                                    <h4>Mobile Apps</h4>
+                                    <p>Native and cross-platform mobile solutions for iOS and Android that deliver seamless user experiences.</p>
+                                </div>
+                                <div class="service-row-arrow">→</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="section-header">
+                    <br><br><br>
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Let's create something amazing together</p>
+                </div>
+                
+
+                
+                    <div class="services-list">
+                           
+                                               @foreach (var e in Model)
+{
+
+
+
+                        <div class="service-row">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>@e.Personal_info_email</p>
+                            </div>
+                        </div>
+                       <div class="service-row">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Whatsapp & Call </h4>
+                                <p>@e.Personal_info_phone</p>
+                            </div>
+                        </div>
+
+ <div class="service-row">                     
+           <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>@e.Personal_info_Location</p>
+                            </div>
+                        </div>
+                        }
+                    </div>
+               
+
+                <footer class="footer" id="mainFooter">
+
+                    <br />  <br />  <br />
+                    <p>© 2026 Tajoj-plt. all rights are prseved </a></p>
+                </footer>
+                
+            </div>
+
+   
+   
+    </div>
